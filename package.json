@@ -1,0 +1,30 @@
+{
+  "name": "novaflow-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NovaFlow — Chrome extension build tooling",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/clean.mjs && npm run build:injected && npm run build:extension && npm run build:ui && node scripts/write-manifest.mjs",
+    "build:injected": "esbuild injected/entry.ts --bundle --format=iife --platform=browser --target=chrome114 --outfile=dist/injected.js --legal-comments=linked --minify",
+    "build:extension": "esbuild src/background.ts src/content-script.ts --bundle --format=esm --platform=browser --target=chrome114 --outdir=dist --entry-names=[name] --minify",
+    "build:ui": "vite build --config ui/vite.config.ts",
+    "watch": "npm run build:extension -- --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.268",
+    "@vitejs/plugin-vue": "^5.1.4",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue": "^3.5.13",
+    "vue-tsc": "^2.1.10"
+  },
+  "dependencies": {
+    "@wppconnect/wa-js": "4.0.0",
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.7",
+    "libphonenumber-js": "^1.12.42",
+    "xlsx": "^0.18.5"
+  }
+}

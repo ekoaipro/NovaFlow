@@ -1,0 +1,42 @@
+:root {
+  --nf-bg: #0f172a;
+  --nf-surface: #1e293b;
+  --nf-elevated: #334155;
+  --nf-text: #f8fafc;
+  --nf-muted: #94a3b8;
+  --nf-accent: #38bdf8;
+  --nf-accent2: #a78bfa;
+  --nf-danger: #f87171;
+  --nf-success: #4ade80;
+  --nf-radius: 12px;
+  --nf-font: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 380px;
+  max-width: 420px;
+  font-family: var(--nf-font);
+  background: linear-gradient(160deg, #0f172a 0%, #1e1b4b 45%, #0f172a 100%);
+  color: var(--nf-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+#app {
+  min-height: 520px;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}

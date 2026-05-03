@@ -1,0 +1,14 @@
+{
+  "appName": {
+    "message": "NovaFlow for WhatsApp Web",
+    "description": "Extension display name."
+  },
+  "appShort": {
+    "message": "NovaFlow",
+    "description": "Short toolbar label."
+  },
+  "appDesc": {
+    "message": "Dual-power WhatsApp marketing tool: organize audiences and send messages on WhatsApp Web. Not affiliated with Meta or WhatsApp.",
+    "description": "Chrome Web Store description."
+  }
+}
